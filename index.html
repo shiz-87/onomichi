@@ -1,0 +1,2207 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="" type="image/x-icon" />
+
+    <!-- 検索にヒットしないようにする -->
+    <meta name="robots" content="noindex" />
+
+    <title>#見つけて尾道レトロキャンペーン!</title>
+    <meta
+      name="description"
+      content="あなたの見つけたレトロな尾道の一枚をInstagramに投稿しよう"
+    />
+
+    <!-- OGP -->
+    <meta property="og:title" content="#見つけて尾道レトロキャンペーン!" />
+    <meta
+      property="og:description"
+      content="あなたの見つけたレトロな尾道の一枚をInstagramに投稿しよう"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://onomichi.shiz87.shop/" />
+    <meta
+      property="og:image"
+      content="https://onomichi.shiz87.shop/img/ogp.webp"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Courgette&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Kiwi+Maru&family=Noto+Sans+JP:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- スタイルシート -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- ヘッダーここから -->
+    <header class="header">
+      <div class="header__inner inner">
+        <h1 class="header__logo">
+          <a href="#">
+            <picture>
+              <source
+                media="(min-width: 900px)"
+                srcset="./img/logo.svg"
+                width="183"
+                height="24"
+              />
+              <img
+                src="./img/sp/logo.svg"
+                alt="Snap Onomichi"
+                width="210"
+                height="27"
+              />
+            </picture>
+          </a>
+        </h1>
+
+        <!-- ドロワーアイコン -->
+        <button
+          id="js-drawer-icon"
+          class="header__open drawer-icon"
+          aria-label="メニューを開く"
+        >
+          <span class="drawer-icon__bar">
+            <span class="drawer-icon__dot"></span
+          ></span>
+          <span class="drawer-icon__bar"></span>
+          <span class="drawer-icon__bar"></span>
+        </button>
+
+        <!-- ヘッダーナビゲーション -->
+        <nav class="header__nav" aria-label="ヘッダーナビゲーション">
+          <a href="#about" class="header__link">キャンペーンについて</a>
+          <a href="#prizes" class="header__link">特典</a>
+          <a href="#spots" class="header__link">おすすめスポット</a>
+          <a href="#qa" class="header__link">よくある質問</a>
+          <a href="#entry" class="header__link">参加要項</a>
+          <a href="#how-to-enter" class="header__button button">応募してみる</a>
+        </nav>
+      </div>
+    </header>
+    <!-- ヘッダーここまで -->
+
+    <!-- ドロワーメニューここから -->
+    <div id="js-drawer" class="drawer-content">
+      <nav class="drawer-content__menu" aria-label="ドロワーメニュー">
+        <a href="#about" class="drawer-content__link">キャンペーンについて</a>
+        <a href="#prizes" class="drawer-content__link">キャンペーン特典</a>
+        <a href="#spots" class="drawer-content__link">おすすめスポット</a>
+        <a href="#qa" class="drawer-content__link">よくある質問</a>
+        <a href="#entry" class="drawer-content__link">参加要項</a>
+        <a href="#contact" class="drawer-content__link">お問い合わせ</a>
+      </nav>
+      <div class="drawer__button">
+        <a href="#how-to-enter" class="button">応募してみる</a>
+      </div>
+    </div>
+    <!-- ドロワーメニューここまで -->
+
+    <div class="wrapper">
+      <!-- FVセクションここから -->
+      <section class="fv">
+        <picture class="fv__bg">
+          <source
+            media="(min-width: 900px)"
+            srcset="./img/fv-bg.webp"
+            width="3024"
+            height="1480"
+          />
+          <img
+            src="./img/sp/fv-bg.webp"
+            alt="背景画像"
+            width="750"
+            height="1108"
+          />
+        </picture>
+        <div class="fv__inner inner">
+          <!-- 小見出し -->
+          <p class="fv__sub-title">
+            あなたの見つけたレトロな尾道の一枚を<br />
+            Instagramに投稿しよう
+          </p>
+
+          <!-- メイン見出し -->
+          <h2 class="fv__title">
+            <picture>
+              <source
+                media="(min-width: 900px)"
+                srcset="./img/fv-text-title.svg"
+                width="520"
+                height="158"
+              />
+              <img
+                src="./img/sp/fv-text-title.svg"
+                alt="#見つけて尾道レトロキャンペーン"
+                width="335"
+                height="105"
+              />
+            </picture>
+          </h2>
+
+          <div class="fv__decoration-wrap">
+            <div class="fv__decoration-smart-phone">
+              <picture class="decoration-smart-phone__image">
+                <source
+                  media="(min-width: 900px)"
+                  srcset="./img/fv-hero-smartphone.webp"
+                  width="500"
+                  height="1020"
+                />
+                <img
+                  src="./img/sp/fv-hero-smartphone.webp"
+                  alt="装飾:スマートフォンにインスタグラムの画面を写したもの"
+                  width="400"
+                  height="816"
+                />
+              </picture>
+
+              <!-- スマホの内側のコンテンツ -->
+              <div class="decoration-smart-phone__content">
+                <h3 class="decoration-smart-phone__heading">
+                  #見つけて尾道レトロ
+                </h3>
+                <div class="decoration-smart-phone__body">
+                  <h4 class="decoration-smart-phone__sub-heading">応募期間</h4>
+                  <p class="decoration-smart-phone__text">
+                    2022/8/1(月)〜9/30(金)
+                  </p>
+                  <div class="decoration-smart-phone__button">
+                    <a href="#contact" class="button"> 応募してみる </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 装飾 -->
+            <div class="fv__decoration-sub-copy1">
+              <img
+                src="./img/fv-deco-fukidashi1.svg"
+                width="243"
+                height="129"
+                alt="Share a moment in a snap!"
+              />
+            </div>
+
+            <div class="fv__decoration-sub-copy2">
+              <img
+                src="./img/fv-deco-fukidashi2.svg"
+                width="150"
+                height="106"
+                alt="Share a moment in a snap!"
+              />
+            </div>
+
+            <div class="fv__decoration-badge">
+              <img
+                src="./img/fv-deco-budge.svg"
+                width="180"
+                height="180"
+                alt="尾道ギフトを100名様にプレゼント"
+              />
+            </div>
+
+            <div class="fv__decoration-drink">
+              <img
+                src="./img/fv-deco-drink.png"
+                width="222"
+                height="584"
+                alt="ドリンク"
+              />
+            </div>
+
+            <div class="fv__decoration-food">
+              <img
+                src="./img/fv-deco-food.png"
+                width="254"
+                height="246"
+                alt="お菓子"
+              />
+            </div>
+
+            <div class="fv__decoration-black-cat">
+              <img
+                src="./img/fv-deco-cat-black.png"
+                width="340"
+                height="380"
+                alt=""
+              />
+            </div>
+
+            <div class="fv__decoration-brown-cat">
+              <img
+                src="./img/fv-deco-cat-brown.png"
+                width="466"
+                height="348"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- FVセクションここまで -->
+
+      <!-- ABOUTセクションここから -->
+      <section id="about" class="about">
+        <!-- 外側の装飾画像ここから -->
+        <div class="about__decoration about__decoration-stripe-box visible-lg">
+          <img
+            src="./img/about-deco1.png"
+            alt="装飾用のストライプの画像"
+            width="500"
+            height="500"
+          />
+        </div>
+        <picture class="about__decoration about__decoration-ropeway">
+          <source
+            media="(min-width: 900px)"
+            srcset="./img/about-deco2.webp"
+            width="900"
+            height="960"
+          />
+          <img
+            src="./img/sp/about-deco2.png"
+            alt="装飾用のロープウェイの写真"
+            width="400"
+            height="400"
+          />
+        </picture>
+
+        <picture class="about__decoration about__decoration-stairs">
+          <source
+            media="(min-width: 900px)"
+            srcset="./img/about-deco3.webp"
+            width="854"
+            height="1634"
+          />
+          <img
+            src="./img/sp/about-deco3.png"
+            alt="装飾用の階段の写真"
+            width="276"
+            height="430"
+          />
+        </picture>
+
+        <div class="about__decoration about__decoration-cat-footprints">
+          <img
+            src="./img/deco-pawpads-upper-right.svg"
+            alt="装飾用の猫の足跡"
+            width="100"
+            height="220"
+          />
+        </div>
+
+        <picture class="about__decoration about__decoration-ship">
+          <source
+            media="(min-width: 900px)"
+            srcset="./img/about-deco4.webp"
+            width="900"
+            height="960"
+          />
+          <img
+            src="./img/sp/about-deco4.png"
+            alt="装飾用の船の写真"
+            width="400"
+            height="400"
+          />
+        </picture>
+
+        <div class="about__decoration about__decoration-wavy-line visible-lg">
+          <img
+            src="./img/about-deco5.svg"
+            alt="装飾用の波の画像"
+            width="876"
+            height="48"
+          />
+        </div>
+        <div class="about__decoration about__decoration-goods1">
+          <img
+            src="./img/about-deco6.png"
+            alt="装飾用のグッズ写真"
+            width="202"
+            height="201"
+          />
+        </div>
+        <div class="about__decoration about__decoration-goods2">
+          <img
+            src="./img/about-deco7.png"
+            alt="装飾用のグッズ写真"
+            width="616"
+            height="302"
+          />
+        </div>
+        <!-- 外側の装飾画像ここまで -->
+
+        <div class="about__inner inner">
+          <div class="about__content about-content">
+            <div class="heading">
+              <div class="heading__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24">
+                  <path
+                    fill="currentColor"
+                    d="M18 13v-2h4v2zm1.2 7L16 17.6l1.2-1.6l3.2 2.4zm-2-12L16 6.4L19.2 4l1.2 1.6zM5 19v-4H4q-.825 0-1.412-.587T2 13v-2q0-.825.588-1.412T4 9h4l5-3v12l-5-3H7v4zm9-3.65v-6.7q.675.6 1.088 1.463T15.5 12t-.413 1.888T14 15.35"
+                  />
+                </svg>
+              </div>
+              <h2 class="heading__title">
+                <span class="heading__title-en">About</span>
+                <span class="heading__title-ja">キャンペーンについて</span>
+              </h2>
+            </div>
+            <p class="about__message1">
+              <span class="visible-lg">＼</span
+              >あなたの心が動いた尾道の瞬間を<span class="visible-lg">、</span
+              ><br class="hidden-lg" /><span class="hidden-lg">＼</span
+              >おしえてください！ ／
+            </p>
+            <p class="about__text">
+              風情あふれる坂道に、静かに佇むお寺。<br />
+              路地裏の角をまがれば<br class="hidden-lg" />
+              気ままにお昼寝する猫に出会え、<br />
+              ふと振り返れば、美しい瀬戸内の海が。<br />
+              <br />
+              数々の映画の舞台にもなってきたこの街には<br />
+              心がほどけるような、<br class="hidden-lg" />
+              レトロでやさしい風景が広がっています。<br />
+              <br />
+              あなたの見つけた尾道のなつかしい景色を、<br />
+              ぜひおしえてください。<br />
+              <br />
+              尾道観光部（<a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-text"
+                >@onomichi_retro</a
+              >）を<br class="hidden-lg" />
+              フォロー&<br class="visible-lg" />尾道で撮影した写真を、<br
+                class="hidden-lg"
+              />
+              ハッシュタグ<span class="font-bold">「#見つけて尾道レトロ」</span
+              >を<br class="hidden-lg" />つけて<br
+                class="visible-lg"
+              />Instagramに投稿いただいた方の中から
+            </p>
+            <p class="about__message2">尾道のギフトを100名様にプレゼント！</p>
+            <div class="about__button">
+              <a href="#how-to-enter" class="button">参加の仕方はこちら</a>
+            </div>
+
+            <!-- 装飾画像 -->
+            <div class="about-content__image about-content__image-pic1">
+              <img
+                src="./img/about-img-left.png"
+                alt="景色の写真"
+                width="294"
+                height="236"
+              />
+            </div>
+            <div class="about-content__image about-content__image-pic2">
+              <img
+                src="./img/about-img-right.png"
+                alt="景色の写真"
+                width="294"
+                height="236"
+              />
+            </div>
+            <div class="about-content__image about-content__image-3">
+              <img
+                src="./img/about-img-arrow.svg"
+                alt="矢印アイコン"
+                width="140"
+                height="50"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- ONOMICHI～スライダー -->
+        <div class="about__bottom">
+          <picture class="about__bottom-letter">
+            <source
+              media="(min-width: 900px)"
+              srcset="./img/text-title-onomichi.svg"
+              width="891"
+              height="97"
+            />
+            <img
+              src="./img/sp/text-title-onomichi.svg"
+              alt="ONOMICHI"
+              width="357"
+              height="40"
+            />
+          </picture>
+
+          <!-- AboutセクションSwiper -->
+          <div class="about__swiper">
+            <div class="swiper about-swiper">
+              <div class="swiper-wrapper about-swiper__wrapper">
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper1.webp"
+                    alt="サンドイッチの写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper2.webp"
+                    alt="猫の写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper3.webp"
+                    alt="建物の写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper4.webp"
+                    alt="スイーツの写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper5.webp"
+                    alt="カフェの雰囲気の写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper6.webp"
+                    alt="猫とコーヒーの写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper7.webp"
+                    alt="建物の写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper8.webp"
+                    alt="オレンジジュースを注いでいる写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper9.webp"
+                    alt="神社の写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper10.webp"
+                    alt="寝ている猫の写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper1.webp"
+                    alt="サンドイッチの写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper2.webp"
+                    alt="猫の写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper3.webp"
+                    alt="建物の写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper4.webp"
+                    alt="スイーツの写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper5.webp"
+                    alt="カフェの雰囲気の写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper6.webp"
+                    alt="猫とコーヒーの写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper7.webp"
+                    alt="建物の写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper8.webp"
+                    alt="オレンジジュースを注いでいる写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper9.webp"
+                    alt="神社の写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+                <div class="swiper-slide about-swiper__slide">
+                  <img
+                    src="./img/about-swiper10.webp"
+                    alt="寝ている猫の写真"
+                    width="400"
+                    height="400"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ABOUTセクションここまで -->
+
+      <!-- HOW TO ENTERセクションここから -->
+      <section id="how-to-enter" class="how-to-enter">
+        <div class="how-to-enter__inner inner">
+          <!-- 周辺の画像ここから -->
+          <div class="how-to-enter__decoration how-to-enter__decoration-map">
+            <img
+              src="./img/how-to-enter-deco-map.svg"
+              alt="装飾用の地図の画像"
+              width="460"
+              height="689"
+            />
+          </div>
+          <div
+            class="how-to-enter__decoration how-to-enter__decoration-brown-cat"
+          >
+            <img
+              src="./img/how-to-enter-deco-cat-brown.png"
+              alt="装飾用の茶色の猫の写真"
+              width="476"
+              height="282"
+            />
+          </div>
+          <div
+            class="how-to-enter__decoration how-to-enter__decoration-black-cat"
+          >
+            <img
+              src="./img/how-to-enter-deco-cat-black.png"
+              alt="装飾用の黒の猫の写真"
+              width="428"
+              height="363"
+            />
+          </div>
+          <div
+            class="how-to-enter__decoration how-to-enter__decoration-pawpads-top"
+          >
+            <img
+              src="./img/how-to-enter-deco-pawpads-top.svg"
+              alt="装飾用の猫の足跡の画像"
+              width="100"
+              height="220"
+            />
+          </div>
+          <div
+            class="how-to-enter__decoration how-to-enter__decoration-pawpads-center"
+          >
+            <img
+              src="./img/how-to-enter-deco-pawpads-center.svg"
+              alt="装飾用の猫の足跡の画像"
+              width="100"
+              height="220"
+            />
+          </div>
+          <div
+            class="how-to-enter__decoration how-to-enter__decoration-pawpads-bottom"
+          >
+            <img
+              src="./img/how-to-enter-deco-pawpads-bottom.svg"
+              alt="装飾用の猫の足跡の画像"
+              width="55"
+              height="121"
+            />
+          </div>
+          <!-- 周辺の画像ここまで -->
+
+          <div class="heading">
+            <div class="heading__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="3.2" fill="currentColor" />
+                <path
+                  fill="currentColor"
+                  d="M9 2L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2zm3 15c-2.76 0-5-2.24-5-5s2.24-5 5-5s5 2.24 5 5s-2.24 5-5 5"
+                />
+              </svg>
+            </div>
+            <h2 class="heading__title">
+              <span class="heading__title-en">How to Enter</span>
+              <span class="heading__title-ja">応募の仕方</span>
+            </h2>
+          </div>
+
+          <!-- STEPS -->
+          <div class="how-to-enter__steps">
+            <!-- STEP1 -->
+            <div class="how-to-enter__step">
+              <div class="step-box">
+                <div class="step-box__image">
+                  <img
+                    src="./img/how-to-enter-hero-step1.svg"
+                    alt="応募の仕方ステップ1"
+                    width="280"
+                    height="301"
+                  />
+                </div>
+                <h3 class="step-box__heading">アカウントをフォロー</h3>
+                <p class="step-box__text">
+                  Instagramアプリをダウンロードして、<br />
+                  公式アカウント尾道観光部<br class="visible-lg" />(<a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="link-text"
+                    >@onomichi_retro</a
+                  >)の<br class="hidden-lg" />
+                  Instagramの<br
+                    class="visible-lg"
+                  />アカウントをフォローしてにゃん。
+                </p>
+                <div class="step-box__follow-button">
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="follow-button"
+                  >
+                    onomichi_tabi をフォロー
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP2 -->
+            <div class="how-to-enter__step">
+              <div class="step-box">
+                <div class="step-box__image">
+                  <img
+                    src="./img/how-to-enter-hero-step2.svg"
+                    alt="応募の仕方ステップ2"
+                    width="280"
+                    height="301"
+                  />
+                </div>
+                <h3 class="step-box__heading">尾道で撮影</h3>
+                <p class="step-box__text">
+                  尾道の旅で「レトロ」を感じられる<br />
+                  写真を撮影してほしいんだにゃ。<br />
+                  美しい景色、愛らしい猫、美味しい<br
+                    class="visible-lg"
+                  />食べ物や<br class="hidden-lg" />
+                  可愛いお土産など、なんでもOK！
+                </p>
+              </div>
+            </div>
+            <div class="how-to-enter__step">
+              <div class="step-box">
+                <div class="step-box__image">
+                  <img
+                    src="./img/how-to-enter-hero-step3.svg"
+                    alt="応募の仕方ステップ3：ハッシュタグをつけて投稿しているイラスト"
+                    width="280"
+                    height="301"
+                  />
+                </div>
+                <h3 class="step-box__heading">ハッシュタグをつけて投稿！</h3>
+                <p class="step-box__text">
+                  ハッシュタグ「<span class="font-bold"
+                    >＃見つけて尾道レトロ</span
+                  >」を<br />
+                  必ずつけて投稿してにゃん！<br />
+                  投稿して頂いた方の中から<br />
+                  100名様に尾道の豪華な商品をプレゼント！
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="how-to-enter__button">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="button"
+              >#見つけて尾道レトロの最新投稿を見る</a
+            >
+          </div>
+        </div>
+      </section>
+      <!-- HOW TO ENTERセクションここまで -->
+
+      <!-- Prizesセクションここから -->
+      <section id="prizes" class="prizes">
+        <div class="prizes__bg-image-left prizes__bg-image visible-lg">
+          <img
+            src="./img/prizes-deco-triangle-left.svg"
+            alt=""
+            width="315"
+            height="86"
+          />
+        </div>
+        <div class="prizes__bg-image-right prizes__bg-image visible-lg">
+          <img
+            src="./img/prizes-deco-triangle-right.svg"
+            alt=""
+            width="315"
+            height="86"
+          />
+        </div>
+
+        <div class="prizes__contents">
+          <div class="prizes__inner inner">
+            <div class="heading">
+              <div class="heading__icon">
+                <svg width="256" height="256" viewBox="0 0 256 256">
+                  <path
+                    fill="currentColor"
+                    d="M216 68h-25.94A33.8 33.8 0 0 0 196 49.69A36.62 36.62 0 0 0 158.31 12A33.44 33.44 0 0 0 134 23.25a54.7 54.7 0 0 0-6 8.3a54.7 54.7 0 0 0-6-8.3A33.44 33.44 0 0 0 97.69 12A36.62 36.62 0 0 0 60 49.69A33.8 33.8 0 0 0 65.94 68H40a20 20 0 0 0-20 20v32a20 20 0 0 0 16 19.6V200a20 20 0 0 0 20 20h144a20 20 0 0 0 20-20v-60.4a20 20 0 0 0 16-19.6V88a20 20 0 0 0-20-20m-4 48h-72V92h72Zm-60-76.83a9.6 9.6 0 0 1 7-3.17h.35A12.62 12.62 0 0 1 172 49a9.6 9.6 0 0 1-3.17 7c-6.9 6.12-18.25 9.26-27.63 10.76c1.5-9.34 4.64-20.69 10.8-27.59m-64.3.53a12.8 12.8 0 0 1 8.91-3.7H97a9.6 9.6 0 0 1 7 3.17c6.12 6.9 9.26 18.24 10.75 27.61C105.45 65.27 94 62.13 87.17 56A9.6 9.6 0 0 1 84 49a12.72 12.72 0 0 1 3.7-9.3M44 92h72v24H44Zm16 48h56v56H60Zm80 56v-56h56v56Z"
+                  />
+                </svg>
+              </div>
+              <h2 class="heading__title">
+                <span class="heading__title-en">Prizes</span>
+                <span class="heading__title-ja">キャンペーン特典</span>
+              </h2>
+            </div>
+            <div class="prizes__text">
+              キャンペーンにご参加いただいた方の中から100名様に、尾道で人気のお土産セットやオリジナルグッズをプレゼント！
+            </div>
+            <div class="prizes__cards">
+              <!-- 特典1 -->
+              <div class="prizes__card prizes-card prizes-card--large">
+                <div class="prizes-card__number">
+                  <img
+                    src="./img/prizes-icon1.svg"
+                    alt="特典1"
+                    width="100"
+                    height="100"
+                  />
+                </div>
+                <div class="prizes-card__inner">
+                  <figure>
+                    <picture class="prizes-card__image">
+                      <source
+                        media="(min-width: 900px)"
+                        srcset="./img/prizes-img1.webp"
+                      />
+                      <img
+                        src="./img/sp/prizes-img1.png"
+                        alt="スイーツセットの画像"
+                        width="880"
+                        height="680"
+                      />
+                    </picture>
+                    <figcaption class="prizes-card__caption">
+                      <h3 class="prizes-card__title">
+                        海街洋菓子店<br />スイーツセット
+                      </h3>
+                    </figcaption>
+                  </figure>
+
+                  <button
+                    type="button"
+                    class="prizes-card__button js-modal-open"
+                    data-dialog="#prizes-modal-1"
+                    aria-label="海街洋菓子店スイーツセットの詳細を表示"
+                  >
+                    <span
+                      class="prizes-card__text-bg prizes-card__text-bg--large"
+                    >
+                      <svg
+                        width="100"
+                        height="100"
+                        viewBox="0 0 100 100"
+                        fill="none"
+                      >
+                        <path d="M100 0V100H0L100 0Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                    <span
+                      class="prizes-card__text-bg2 prizes-card__text-bg2--large"
+                    >
+                      <img
+                        src="./img/prizes-icon-zoom.svg"
+                        alt=""
+                        width="32"
+                        height="32"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 特典2 -->
+              <div class="prizes__card prizes-card prizes-card--large">
+                <div class="prizes-card__number prizes-card__number--large">
+                  <img
+                    src="./img/prizes-icon2.svg"
+                    alt="特典2"
+                    width="100"
+                    height="100"
+                  />
+                </div>
+                <div class="prizes-card__inner">
+                  <figure>
+                    <picture class="prizes-card__image">
+                      <source
+                        media="(min-width: 900px)"
+                        srcset="./img/prizes-img2.webp"
+                      />
+                      <img
+                        src="./img/sp/prizes-img2.png"
+                        alt="招き猫の画像"
+                        width="880"
+                        height="680"
+                      />
+                    </picture>
+                    <figcaption class="prizes-card__caption">
+                      <h3 class="prizes-card__title">
+                        ねこねこ<br class="hidden-lg" />グッズセット
+                      </h3>
+                    </figcaption>
+                  </figure>
+
+                  <button
+                    type="button"
+                    class="prizes-card__button js-modal-open"
+                    data-dialog="#prizes-modal-2"
+                    aria-label="ねこねこグッズセットの詳細を表示"
+                  >
+                    <span
+                      class="prizes-card__text-bg prizes-card__text-bg--large"
+                    >
+                      <svg
+                        width="100"
+                        height="100"
+                        viewBox="0 0 100 100"
+                        fill="none"
+                      >
+                        <path d="M100 0V100H0L100 0Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                    <span
+                      class="prizes-card__text-bg2 prizes-card__text-bg2--large"
+                    >
+                      <img
+                        src="./img/prizes-icon-zoom.svg"
+                        alt=""
+                        width="32"
+                        height="32"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 特典3 -->
+              <div class="prizes__card prizes-card">
+                <div class="prizes-card__number">
+                  <img
+                    src="./img/prizes-icon3.svg"
+                    alt="特典3"
+                    width="100"
+                    height="100"
+                  />
+                </div>
+                <div class="prizes-card__inner">
+                  <figure>
+                    <picture class="prizes-card__image">
+                      <source
+                        media="(min-width: 900px)"
+                        srcset="./img/prizes-img3.webp"
+                      />
+                      <img
+                        src="./img/sp/prizes-img3.png"
+                        alt="ラーメンの画像"
+                        width="560"
+                        height="480"
+                      />
+                    </picture>
+                    <figcaption class="prizes-card__caption">
+                      <h3 class="prizes-card__title">尾道ラーメンセット</h3>
+                    </figcaption>
+                  </figure>
+
+                  <button
+                    type="button"
+                    class="prizes-card__button js-modal-open"
+                    data-dialog="#prizes-modal-3"
+                    aria-label="尾道ラーメンセットの詳細を表示"
+                  >
+                    <span class="prizes-card__text-bg">
+                      <svg
+                        width="100"
+                        height="100"
+                        viewBox="0 0 100 100"
+                        fill="none"
+                      >
+                        <path d="M100 0V100H0L100 0Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                    <span class="prizes-card__text-bg2">
+                      <img
+                        src="./img/prizes-icon-zoom.svg"
+                        alt=""
+                        width="32"
+                        height="32"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 特典4 -->
+              <div class="prizes__card prizes-card">
+                <div class="prizes-card__number">
+                  <img
+                    src="./img/prizes-icon4.svg"
+                    alt="特典4"
+                    width="100"
+                    height="100"
+                  />
+                </div>
+                <div class="prizes-card__inner">
+                  <figure>
+                    <picture class="prizes-card__image">
+                      <source
+                        media="(min-width: 900px)"
+                        srcset="./img/prizes-img4.webp"
+                      />
+                      <img
+                        src="./img/sp/prizes-img4.png"
+                        alt="コップに入ったホットコーヒーの画像"
+                        width="560"
+                        height="480"
+                      />
+                    </picture>
+                    <figcaption class="prizes-card__caption">
+                      <h3 class="prizes-card__title">
+                        おうちで<br />喫茶店セット
+                      </h3>
+                    </figcaption>
+                  </figure>
+
+                  <button
+                    type="button"
+                    class="prizes-card__button js-modal-open"
+                    data-dialog="#prizes-modal-4"
+                    aria-label="おうちで喫茶店セットの詳細を表示"
+                  >
+                    <span class="prizes-card__text-bg">
+                      <svg
+                        width="100"
+                        height="100"
+                        viewBox="0 0 100 100"
+                        fill="none"
+                      >
+                        <path d="M100 0V100H0L100 0Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                    <span class="prizes-card__text-bg2">
+                      <img
+                        src="./img/prizes-icon-zoom.svg"
+                        alt=""
+                        width="32"
+                        height="32"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 特典5 -->
+              <div class="prizes__card prizes-card">
+                <div class="prizes-card__number">
+                  <img
+                    src="./img/prizes-icon5.svg"
+                    alt="特典5"
+                    width="100"
+                    height="100"
+                  />
+                </div>
+                <div class="prizes-card__inner">
+                  <figure>
+                    <picture class="prizes-card__image">
+                      <source
+                        media="(min-width: 900px)"
+                        srcset="./img/prizes-img5.webp"
+                      />
+                      <img
+                        src="./img/sp/prizes-img5.png"
+                        alt="かごに入ったトートバッグの画像"
+                        width="560"
+                        height="480"
+                      />
+                    </picture>
+                    <figcaption class="prizes-card__caption">
+                      <h3 class="prizes-card__title">
+                        工房尾道帆布<br />
+                        オリジナルトート
+                      </h3>
+                    </figcaption>
+                  </figure>
+
+                  <button
+                    type="button"
+                    class="prizes-card__button js-modal-open"
+                    data-dialog="#prizes-modal-5"
+                    aria-label="工房尾道帆布オリジナルトートの詳細を表示"
+                  >
+                    <span class="prizes-card__text-bg">
+                      <svg
+                        width="100"
+                        height="100"
+                        viewBox="0 0 100 100"
+                        fill="none"
+                      >
+                        <path d="M100 0V100H0L100 0Z" fill="currentColor" />
+                      </svg>
+                    </span>
+                    <span class="prizes-card__text-bg2">
+                      <img
+                        src="./img/prizes-icon-zoom.svg"
+                        alt=""
+                        width="32"
+                        height="32"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="prizes__button">
+              <a
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button"
+                >#見つけて尾道レトロ の最新投稿を見る</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="prizes__bottom">
+          <picture class="prizes__bottom-bg">
+            <source
+              media="(min-width: 900px)"
+              srcset="./img/prizes-bg.webp"
+              width="3024"
+              height="1280"
+            />
+            <img
+              src="./img/sp/prizes-bg.webp"
+              alt=""
+              decoding="async"
+              width="1160"
+              height="520"
+            />
+          </picture>
+        </div>
+
+        <!-- Prizesセクション モーダルここから -->
+        <div class="prizes__modal">
+          <!-- 特典① -->
+          <dialog
+            id="prizes-modal-1"
+            class="prizes-modal js-prizes-modal"
+            aria-label="海街洋菓子店 スイーツセット詳細"
+          >
+            <div class="prizes-modal__head">
+              <div class="prizes-modal__image">
+                <img
+                  src="./img/prizes-modal1.webp"
+                  alt=""
+                  width="960"
+                  height="600"
+                />
+              </div>
+            </div>
+            <div class="prizes-modal__body">
+              <h3 class="prizes-modal__title">海街洋菓子店 スイーツセット</h3>
+              <p class="prizes-modal__text">
+                海沿いにあるケーキ屋さん、<br />
+                海街洋菓子店の人気焼き菓子詰め合わせセット。<br />
+                こだわりのバターをふんだんに使ったリッチな味わいで、濃厚なコクが後を引く美味しさです。
+              </p>
+              <button
+                class="prizes-modal__button button js-modal-close"
+                data-dialog="#prizes-modal-1"
+              >
+                閉じる
+              </button>
+            </div>
+          </dialog>
+
+          <!-- 特典② -->
+          <dialog
+            id="prizes-modal-2"
+            class="prizes-modal js-prizes-modal"
+            aria-label="ねこねこグッズセット詳細"
+          >
+            <div class="prizes-modal__head">
+              <div class="prizes-modal__image">
+                <img
+                  src="./img/prizes-modal2.webp"
+                  alt=""
+                  width="960"
+                  height="600"
+                />
+              </div>
+            </div>
+            <div class="prizes-modal__body">
+              <h3 class="prizes-modal__title">ねこねこグッズセット</h3>
+              <p class="prizes-modal__text">
+                お土産としても大人気の猫グッズを集めました。<br />
+                お家で、オフィスで、<br />
+                眺めているだけでも癒されてしまう<br />
+                愛らしい猫たちと一緒に。
+              </p>
+              <button
+                class="prizes-modal__button button js-modal-close"
+                data-dialog="#prizes-modal-2"
+              >
+                閉じる
+              </button>
+            </div>
+          </dialog>
+
+          <!-- 特典③ -->
+          <dialog
+            id="prizes-modal-3"
+            class="prizes-modal js-prizes-modal"
+            aria-label="尾道ラーメンセット詳細"
+          >
+            <div class="prizes-modal__head">
+              <div class="prizes-modal__image">
+                <img
+                  src="./img/prizes-modal3.webp"
+                  alt=""
+                  width="960"
+                  height="600"
+                />
+              </div>
+            </div>
+            <div class="prizes-modal__body">
+              <h3 class="prizes-modal__title">尾道ラーメンセット</h3>
+              <p class="prizes-modal__text">
+                全国にファンがいる本格的な尾道ラーメンをお家で。<br />
+                尾道ラーメンといえば、透き通った醤油スープと、<br />
+                平打ち麺が特徴です。<br />
+                コクがありながらまろやかな味のスープは<br />
+                思わず飲み干したくなるお味。
+              </p>
+              <button
+                class="prizes-modal__button button js-modal-close"
+                data-dialog="#prizes-modal-3"
+              >
+                閉じる
+              </button>
+            </div>
+          </dialog>
+
+          <!-- 特典④ -->
+          <dialog
+            id="prizes-modal-4"
+            class="prizes-modal js-prizes-modal"
+            aria-label="おうちで喫茶店セット詳細"
+          >
+            <div class="prizes-modal__head">
+              <div class="prizes-modal__image">
+                <img
+                  src="./img/prizes-modal4.webp"
+                  alt=""
+                  width="960"
+                  height="600"
+                />
+              </div>
+            </div>
+            <div class="prizes-modal__body">
+              <h3 class="prizes-modal__title">おうちで喫茶店セット</h3>
+              <p class="prizes-modal__text">
+                尾道の人気喫茶店のコーヒー豆を使用したドリップバッグとマグカップのセット。<br />
+                香り高い深煎りの豆は、カフェオレにするのも◎<br />
+                カンタンに楽しめるドリップバッグは、<br />
+                オフィスや在宅ワーク時、忙しい家事の合間など<br />
+                日常のさまざまなシーンで大活躍。
+              </p>
+              <button
+                class="prizes-modal__button button js-modal-close"
+                data-dialog="#prizes-modal-4"
+              >
+                閉じる
+              </button>
+            </div>
+          </dialog>
+
+          <!-- 特典⑤ -->
+          <dialog
+            id="prizes-modal-5"
+            class="prizes-modal js-prizes-modal"
+            aria-label="工房尾道帆布オリジナルトート詳細"
+          >
+            <div class="prizes-modal__head">
+              <div class="prizes-modal__image">
+                <img
+                  src="./img/prizes-modal5.webp"
+                  alt=""
+                  width="960"
+                  height="600"
+                />
+              </div>
+            </div>
+            <div class="prizes-modal__body">
+              <h3 class="prizes-modal__title">工房尾道帆布オリジナルトート</h3>
+              <p class="prizes-modal__text">
+                工房尾道帆布とコラボした、<br />
+                本キャンペーンオリジナルトート。<br />
+                シンプルなデザインで、シーンを選ばず<br />
+                お使いいただけます。<br />
+                しっかりした生地で、<br />
+                年月とともに変化していく風合いも魅力。
+              </p>
+              <button
+                class="prizes-modal__button button js-modal-close"
+                data-dialog="#prizes-modal-5"
+              >
+                閉じる
+              </button>
+            </div>
+          </dialog>
+        </div>
+        <!-- Prizesセクション モーダルここまで -->
+      </section>
+      <!-- Prizesセクションここまで -->
+
+      <!-- Spotsセクションここから -->
+      <section id="spots" class="spots">
+        <div class="spots__inner">
+          <div class="spots__decoration visible-lg">
+            <img
+              src="./img/deco-pawpads-upper-right.svg"
+              alt="猫の肉球"
+              class="spots__decoration-image"
+              width="100"
+              height="220"
+            />
+          </div>
+          <div class="spots__container">
+            <h2 class="spots__title">
+              <span class="spots__title-icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path
+                    d="M9.98312 15.9804L14.8248 18.9087C15.7115 19.4454 16.7965 18.6521 16.5631 17.6488L15.2798 12.1421L19.5615 8.43208C20.3431 7.75542 19.9231 6.47208 18.8965 6.39042L13.2615 5.91208L11.0565 0.70875C10.6598 -0.23625 9.30645 -0.23625 8.90978 0.70875L6.70478 5.90042L1.06978 6.37875C0.0431171 6.46042 -0.376883 7.74375 0.404784 8.42042L4.68645 12.1304L3.40312 17.6371C3.16978 18.6404 4.25478 19.4337 5.14145 18.8971L9.98312 15.9804Z"
+                    fill="#FFEE56"
+                  />
+                </svg>
+              </span>
+              <span class="spots__title-text">おすすめスポット</span>
+            </h2>
+
+            <!-- SpotsセクションのSlider -->
+            <div class="spots__slider">
+              <div class="swiper spots__swiper">
+                <div class="swiper-wrapper spots__swiper-wrapper">
+                  <!-- 1枚目 -->
+                  <div class="swiper-slide spots__swiper-slide">
+                    <div class="spots-card">
+                      <figure>
+                        <picture class="spots-card__image">
+                          <source
+                            media="(min-width: 900px)"
+                            srcset="./img/spots-swiper1.webp"
+                            width="688"
+                            height="480"
+                          />
+                          <img
+                            src="./img/sp/spots-swiper1.webp"
+                            alt="海雲塔ごしに見える坂と海のパノラマ"
+                            decoding="async"
+                            width="480"
+                            height="360"
+                          />
+                        </picture>
+                        <figcaption class="spots-card__body">
+                          <h3 class="spots-card__title">天寧寺　海雲塔</h3>
+                          <p class="spots-card__text">
+                            尾道のシンボルともいえる三重の塔。海雲塔ごしに見える坂と海のパノラマは、まさに絶景そのもの。
+                          </p>
+                        </figcaption>
+                      </figure>
+                    </div>
+                  </div>
+
+                  <!-- 2枚目 -->
+                  <div class="swiper-slide spots__swiper-slide">
+                    <div class="spots-card">
+                      <figure>
+                        <picture class="spots-card__image">
+                          <source
+                            media="(min-width: 900px)"
+                            srcset="./img/spots-swiper2.webp"
+                            width="688"
+                            height="480"
+                          />
+                          <img
+                            src="./img/sp/spots-swiper2.webp"
+                            alt="猫の写真"
+                            decoding="async"
+                            width="480"
+                            height="360"
+                          />
+                        </picture>
+                        <figcaption class="spots-card__body">
+                          <h3 class="spots-card__title">猫の細道</h3>
+                          <p class="spots-card__text">
+                            尾道名物といえば、やっぱり猫！猫たちが集まりやすいスポットとして有名な猫の細道は、神社の手前からお寺までおよそ200メートル続きます。あちこちに飾られた猫のアートを見るのも楽しいですよ。
+                          </p>
+                        </figcaption>
+                      </figure>
+                    </div>
+                  </div>
+
+                  <!-- 3枚目 -->
+                  <div class="swiper-slide spots__swiper-slide">
+                    <div class="spots-card">
+                      <figure>
+                        <picture class="spots-card__image">
+                          <source
+                            media="(min-width: 900px)"
+                            srcset="./img/spots-swiper3.webp"
+                            width="688"
+                            height="480"
+                          />
+                          <img
+                            src="./img/sp/spots-swiper3.webp"
+                            alt="本通商店街の写真"
+                            decoding="async"
+                            width="480"
+                            height="360"
+                          />
+                        </picture>
+                        <figcaption class="spots-card__body">
+                          <h3 class="spots-card__title">本通商店街</h3>
+                          <p class="spots-card__text">
+                            東西にのびる通りには、個性豊かなお店が並びます。尾道ならではのお土産探しにもぴったりのエリアです。風情あふれる通りを歩きながら、自分だけの宝物探しにでかけましょう！
+                          </p>
+                        </figcaption>
+                      </figure>
+                    </div>
+                  </div>
+
+                  <!-- 4枚目 -->
+                  <div class="swiper-slide spots__swiper-slide">
+                    <div class="spots-card">
+                      <figure>
+                        <picture class="spots-card__image">
+                          <source
+                            media="(min-width: 900px)"
+                            srcset="./img/spots-swiper4.webp"
+                            width="688"
+                            height="480"
+                          />
+                          <img
+                            src="./img/sp/spots-swiper4.webp"
+                            alt="向島産の帆布を使ったバッグの写真"
+                            decoding="async"
+                            width="480"
+                            height="360"
+                          />
+                        </picture>
+                        <figcaption class="spots-card__body">
+                          <h3 class="spots-card__title">工房尾道帆布</h3>
+                          <p class="spots-card__text">
+                            向島産の帆布を使ったバッグや小物がそろうお店。ポケット追加などのオーダー（有料）も可能です。店内には、帆布の織機も展示してあります。旅の相棒になるバッグを探してみるのもいいかも！
+                          </p>
+                        </figcaption>
+                      </figure>
+                    </div>
+                  </div>
+
+                  <!-- 5枚目 -->
+                  <div class="swiper-slide spots__swiper-slide">
+                    <div class="spots-card">
+                      <figure>
+                        <picture class="spots-card__image">
+                          <source
+                            media="(min-width: 900px)"
+                            srcset="./img/spots-swiper5.webp"
+                            width="688"
+                            height="480"
+                          />
+                          <img
+                            src="./img/sp/spots-swiper5.webp"
+                            alt="銭湯を改装したユニークなカフェの写真"
+                            decoding="async"
+                            width="480"
+                            height="360"
+                          />
+                        </picture>
+                        <figcaption class="spots-card__body">
+                          <h3 class="spots-card__title">ゆーゆー</h3>
+                          <p class="spots-card__text">
+                            約100年続いた銭湯を改装したユニークなカフェ。のれんの向こうには、脱衣ロッカーやタイル張りの壁が残っており、当時のおもかげを色濃く感じることができます。地元産のジュースや調味料なども扱っており、お土産にもぴったり。
+                          </p>
+                        </figcaption>
+                      </figure>
+                    </div>
+                  </div>
+
+                  <!-- 6枚目 -->
+                  <div class="swiper-slide spots__swiper-slide">
+                    <div class="spots-card">
+                      <figure>
+                        <picture class="spots-card__image">
+                          <source
+                            media="(min-width: 900px)"
+                            srcset="./img/spots-swiper6.webp"
+                            width="688"
+                            height="480"
+                          />
+                          <img
+                            src="./img/sp/spots-swiper6.webp"
+                            alt="アイスコーヒーの写真"
+                            decoding="async"
+                            width="480"
+                            height="360"
+                          />
+                        </picture>
+                        <figcaption class="spots-card__body">
+                          <h3 class="spots-card__title">AIRSHIP COFFEE</h3>
+                          <p class="spots-card__text">
+                            元航海士のコーヒー専門家が営むカフェ。大のコーヒー好きであるオーナー自身が、古民家を再生して開いたお店です。こだわりの詰まったコーヒーは、コーヒー通も唸るおいしさ。テイクアウトして海辺で飲むのもおすすめ！
+                          </p>
+                        </figcaption>
+                      </figure>
+                    </div>
+                  </div>
+
+                  <!-- 7枚目 -->
+                  <div class="swiper-slide spots__swiper-slide">
+                    <div class="spots-card">
+                      <figure>
+                        <picture class="spots-card__image">
+                          <source
+                            media="(min-width: 900px)"
+                            srcset="./img/spots-swiper7.webp"
+                            width="788"
+                            height="480"
+                          />
+                          <img
+                            src="./img/sp/spots-swiper7.webp"
+                            alt="みたらしパフェの写真"
+                            decoding="async"
+                            width="480"
+                            height="360"
+                          />
+                        </picture>
+                        <figcaption class="spots-card__body">
+                          <h3 class="spots-card__title">
+                            日暮亭（ひぐらしてい）
+                          </h3>
+                          <p class="spots-card__text">
+                            築百年のお家をリノベーションし、畳や梁が建築当時のまま残る喫茶店。和のスイーツが楽しめます。人気メニューはみたらしパフェ。
+                          </p>
+                        </figcaption>
+                      </figure>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ナビゲーション -->
+          <div class="spots__arrows visible-lg">
+            <div class="swiper-button-prev spots__prev visible-lg"></div>
+            <div class="swiper-button-next spots__next visible-lg"></div>
+          </div>
+
+          <div class="spots__bottom">
+            <picture class="spots-bottom__image">
+              <source
+                media="(min-width: 900px)"
+                srcset="./img/spots-text-title.svg"
+                width="495"
+                height="107"
+              />
+              <img
+                src="./img/sp/spots-text-title.svg"
+                alt="SPOTS"
+                decoding="async"
+                width="255"
+                height="55"
+              />
+            </picture>
+            <div class="spots-bottom__wrap">
+              <p class="spots-bottom__text">
+                レトロな景色に出会える人気の撮影スポットをピックアップ！
+              </p>
+              <div class="spots-bottom__button">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button"
+                  >#見つけて尾道レトロ の最新投稿を見る</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Spotセクションここまで -->
+
+      <!-- Q&Aセクションここから -->
+      <section id="qa" class="qa">
+        <div class="qa__inner inner">
+          <div class="heading">
+            <div class="heading__icon">
+              <svg width="48" height="48" viewBox="0 0 48 48">
+                <path
+                  fill="currentColor"
+                  fill-rule="evenodd"
+                  d="M18.5 6C10.492 6 4 12.492 4 20.5C4 38.5 28 42 28 42v-7h1.5C37.508 35 44 28.508 44 20.5S37.508 6 29.5 6zM24 23.5a2.5 2.5 0 1 0 0-5a2.5 2.5 0 0 0 0 5M34.5 21a2.5 2.5 0 1 1-5 0a2.5 2.5 0 0 1 5 0M16 23.5a2.5 2.5 0 1 0 0-5a2.5 2.5 0 0 0 0 5"
+                  clip-rule="evenodd"
+                />
+              </svg>
+            </div>
+            <h2 class="heading__title">
+              <span class="heading__title-en">Q&A</span>
+              <span class="heading__title-ja">よくあるご質問</span>
+            </h2>
+          </div>
+          <div class="qa__boxes">
+            <!-- 1つ目 -->
+            <div class="qa__box qa-box is-open">
+              <button type="button" class="qa-box__head js-accordion">
+                <span class="qa-box__head-icon">Q</span>
+                <span class="qa-box__head-text"
+                  >ひとりで複数回投稿してもいいですか？</span
+                >
+              </button>
+              <div class="qa-box__body" style="display: block">
+                <div class="qa-box__a">
+                  <span class="qa-box__a-icon">A</span>
+                  <span class="qa-box__a-text"
+                    >期間中であれば何度でも投稿可能ですが、当選は１回限りとなります。</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- 2つ目 -->
+            <div class="qa__box qa-box">
+              <button type="button" class="qa-box__head js-accordion">
+                <span class="qa-box__head-icon">Q</span>
+                <span class="qa-box__head-text"
+                  >過去の尾道旅行の写真でもいいですか？</span
+                >
+              </button>
+              <div class="qa-box__body">
+                <div class="qa-box__a">
+                  <span class="qa-box__a-icon">A</span>
+                  <span class="qa-box__a-text"
+                    >キャンペーン以前の期間に撮影した写真での参加も可能です。ただし、過去のInstagramに投稿済みのものに編集で「<a
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="link-text"
+                      >#見つけて尾道レトロ</a
+                    >」を追加されてもシステム上反映することはできません。ご注意ください。</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- 3つ目 -->
+            <div class="qa__box qa-box">
+              <button type="button" class="qa-box__head js-accordion">
+                <span class="qa-box__head-icon">Q</span>
+                <span class="qa-box__head-text"
+                  >お店の中で写真を撮ってもいいですか？</span
+                >
+              </button>
+              <div class="qa-box__body">
+                <div class="qa-box__a">
+                  <span class="qa-box__a-icon">A</span>
+                  <span class="qa-box__a-text"
+                    >店内で撮影した写真での参加も可能ですが、他人のプライバシーを侵害する写真によるご応募は無効です。店内撮影の際は、必ずお店の人へご確認ください。</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- 4つ目 -->
+            <div class="qa__box qa-box">
+              <button type="button" class="qa-box__head js-accordion">
+                <span class="qa-box__head-icon">Q</span>
+                <span class="qa-box__head-text"
+                  >当選したらプレゼントは選べますか？</span
+                >
+              </button>
+              <div class="qa-box__body">
+                <div class="qa-box__a">
+                  <span class="qa-box__a-icon">A</span>
+                  <span class="qa-box__a-text"
+                    >恐れ入りますが、プレゼントをお選びいただくことはできません。また、ご当選者の発表は当選者の方への連絡をもって代えさせていただきます。</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Q&Aセクションここまで -->
+
+      <!-- Entryセクションここから -->
+      <section id="entry" class="entry">
+        <div class="entry__inner inner">
+          <div class="entry__contents">
+            <div class="heading">
+              <div class="heading__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24">
+                  <path
+                    fill="currentColor"
+                    d="M5 14q-.425 0-.712-.288T4 13t.288-.712T5 12h5q.425 0 .713.288T11 13t-.288.713T10 14zm0-4q-.425 0-.712-.288T4 9t.288-.712T5 8h9q.425 0 .713.288T15 9t-.288.713T14 10zm0-4q-.425 0-.712-.288T4 5t.288-.712T5 4h9q.425 0 .713.288T15 5t-.288.713T14 6zm8 13v-1.65q0-.2.075-.387t.225-.338l5.225-5.2q.225-.225.5-.325t.55-.1q.3 0 .575.113t.5.337l.925.925q.2.225.313.5t.112.55t-.1.563t-.325.512l-5.2 5.2q-.15.15-.337.225T15.65 20H14q-.425 0-.712-.287T13 19m6.575-4.6l.925-.975l-.925-.925l-.95.95zM14.5 18.5h.95l3.025-3.05l-.45-.475l-.475-.45l-3.05 3.025zm0 0v-.95l3.05-3.025l.925.925l-3.025 3.05z"
+                  />
+                </svg>
+              </div>
+              <h2 class="heading__title">
+                <span class="heading__title-en">Entry Requirements</span>
+                <span class="heading__title-ja">参加要項</span>
+              </h2>
+            </div>
+            <div class="entry__content">
+              <dl class="entry__list">
+                <dt class="entry__term">キャンペーン名</dt>
+                <dd class="entry__desc">#見つけて尾道レトロキャンペーン</dd>
+              </dl>
+              <dl class="entry__list">
+                <dt class="entry__term">応募期間</dt>
+                <dd class="entry__desc">2022/8/1(月)〜2022/9/30(金)</dd>
+              </dl>
+              <dl class="entry__list">
+                <dt class="entry__term">内容</dt>
+                <dd class="entry__desc">
+                  尾道観光部（<a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="link-text"
+                    >@onomichi_retro</a
+                  >）をフォロー&尾道で撮影した写真を、ハッシュタグ「<a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="link-text"
+                    >#見つけて尾道レトロ</a
+                  >」をつけてInstagramに投稿いただいた方の中から100名様に尾道のギフトセットやオリジナルグッズをプレゼント！
+                </dd>
+              </dl>
+              <dl class="entry__list">
+                <dt class="entry__term">対象のお客様</dt>
+                <dd class="entry__desc">
+                  日本国内在住で、公式アカウント（<a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="link-text"
+                    >@onomichi_retro</a
+                  >）をフォローのうえ、ハッシュタグをつけて応募された方
+                </dd>
+              </dl>
+              <dl class="entry__list">
+                <dt class="entry__term">注意事項</dt>
+                <dd class="entry__desc">
+                  <ul class="entry__bullets">
+                    <li class="entry__item">
+                      ​​当選のご連絡はInstagramダイレクトメールで
+                      行いますので、公式アカウント（<a
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="link-text"
+                        >@jtb_nihonnoshun</a
+                      >）を必ずフォローしてください。
+                    </li>
+                    <li class="entry__item">
+                      Instagramの投稿を「非公開」設定にされている場合は、本キャンペーンの応募対象外になりますのでご注意ください。
+                    </li>
+                    <li class="entry__item">
+                      ご本人が撮影した写真が対象です。
+                      他人の著作権を侵害する写真、公序良俗に反する写真、他人のプライバシーを侵害する写真によるご応募は無効です。
+                    </li>
+                    <li class="entry__item">
+                      指定のハッシュタグをつけて画像を投稿した時点で肖像権や著作権、その他一切の関連する権利（以下、「肖像権等」といいます）に対する了承がとれているものと見なします。
+                      投稿写真内で確認できる対象物によって肖像権等の第三者の権利侵害があった場合、当社は一切責任を負いません。
+                    </li>
+                    <li class="entry__item">
+                      投稿された写真は<a
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="link-text"
+                        >＠onomichi_retro</a
+                      >にリポスト投稿する場合もあります。
+                    </li>
+                    <li class="entry__item">
+                      発表は当選者の方への連絡をもって代えさせていただきます。
+                    </li>
+                    <li class="entry__item">
+                      ご応募は日本国内在住の方に限ります。
+                    </li>
+                    <li class="entry__item">
+                      ご送信いただいた個人情報は当社が当選者への賞品の発送、本キャンペーンに関する諸連絡に利用するほか、商品やサービスの参考とするために個人を特定しない統計情報の形で利用させていただきます。
+                    </li>
+                    <li class="entry__item">
+                      応募者または当選者の個人情報は当社が管理します。応募者または当選者の個人情報を応募者または当選者の同意なしに業務委託先以外の第三者に開示・提供することはありません。（法令等により開示を求められた場合を除く）なお、ご送信いただいた個人情報は当社の個人情報保護方針に基づき安全かつ適切に管理いたします。詳しくは当社ホームページにて、<a
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="link-text"
+                        >プライバシーポリシー</a
+                      >をご確認ください。
+                    </li>
+                  </ul>
+                </dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+        <picture class="entry__image">
+          <source media="(min-width: 768px)" srcset="./img/entry-bg.webp" />
+          <img
+            src="./img/sp/entry-bg.webp"
+            alt=""
+            decoding="async"
+            width="750"
+            height="198"
+          />
+        </picture>
+      </section>
+      <!-- Entryセクションここまで -->
+
+      <!-- Contactセクションここから -->
+      <section id="contact" class="contact">
+        <div class="contact__inner inner">
+          <div class="heading">
+            <div class="heading__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24">
+                <path
+                  fill="currentColor"
+                  d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2m-.4 4.25l-6.54 4.09c-.65.41-1.47.41-2.12 0L4.4 8.25a.85.85 0 1 1 .9-1.44L12 11l6.7-4.19a.85.85 0 1 1 .9 1.44"
+                />
+              </svg>
+            </div>
+            <h2 class="heading__title">
+              <span class="heading__title-en">Contact</span>
+              <span class="heading__title-ja">お問い合わせ</span>
+            </h2>
+          </div>
+          <p class="contact__message">
+            本キャンペーンに関するお問い合わせは<br class="hidden-lg" />
+            以下のフォームからお願いします。
+          </p>
+
+          <!-- フォーム -->
+          <form class="contact__form">
+            <div class="contact__fields">
+              <!-- お名前 -->
+              <div class="contact__field">
+                <div class="form-field">
+                  <div class="form-field__head">
+                    <label for="your-name" class="form-field__label"
+                      >お名前</label
+                    >
+                    <span class="form-field__tag">必須</span>
+                  </div>
+                  <div class="form-field__item">
+                    <input
+                      class="form-text"
+                      type="text"
+                      name="your-name"
+                      id="your-name"
+                      placeholder="山田太郎"
+                      required
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <!-- メールアドレス -->
+              <div class="contact__field">
+                <div class="form-field">
+                  <div class="form-field__head">
+                    <label for="your-email" class="form-field__label"
+                      >メールアドレス</label
+                    >
+                    <span class="form-field__tag">必須</span>
+                  </div>
+                  <div class="form-field__item">
+                    <input
+                      class="form-text"
+                      type="email"
+                      name="your-email"
+                      id="your-email"
+                      placeholder="info@example.com"
+                      required
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <!-- お問合せ内容(セレクトボックス) -->
+              <div class="contact__field">
+                <div class="form-field">
+                  <div class="form-field__head">
+                    <label for="your-contact" class="form-field__label"
+                      >お問い合わせ内容</label
+                    >
+                    <span class="form-field__tag">必須</span>
+                  </div>
+                  <div class="form-field__item">
+                    <select
+                      name="your-contact"
+                      id="your-contact"
+                      class="form-select"
+                      required
+                    >
+                      <option value="" disabled selected>
+                        選択してください
+                      </option>
+                      <option value="q1">選択項目１</option>
+                      <option value="q2">選択項目２</option>
+                      <option value="q3">選択項目３</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- メールマガジン(ラジオボタン) -->
+              <div class="contact__field">
+                <div class="form-field">
+                  <div class="form-field__head">
+                    <div class="form-field__label">メールマガジン</div>
+                  </div>
+                  <div class="form-field__item">
+                    <div class="form-field__radios">
+                      <!-- ラジオボタン1つ目 -->
+                      <label class="form-field__radio">
+                        <input
+                          class="form-radio__input"
+                          type="radio"
+                          name="your-radio"
+                          value="yes"
+                        />
+                        <span class="form-field__radio-text">希望する</span>
+                      </label>
+
+                      <!-- ラジオボタン2つ目 -->
+                      <label class="form-field__radio">
+                        <input
+                          class="form-radio__input"
+                          type="radio"
+                          name="your-radio"
+                          value="no"
+                        />
+                        <span class="form-field__radio-text">希望しない</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- メッセージ -->
+              <div class="contact__field">
+                <div class="form-field is-option">
+                  <div class="form-field__head">
+                    <label for="your-message" class="form-field__label"
+                      >メッセージ</label
+                    >
+                    <span class="form-field__tag">必須</span>
+                  </div>
+                  <div class="form-field__item">
+                    <textarea
+                      class="form-textarea"
+                      name="your-message"
+                      id="your-message"
+                      rows="10"
+                      required
+                      placeholder="このキャンペーンに関するお問い合わせがある方は、こちらにご相談内容をご入力ください。3営業日以内にご返信いたします。"
+                    ></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- プライバシーポリシー -->
+            <div class="contact__privacy">
+              <label class="form-checkbox">
+                <input
+                  class="form-checkbox__input"
+                  type="checkbox"
+                  name="checkbox"
+                  required
+                />
+                <span class="form-checkbox__text"
+                  ><a href="#" target="_blank" rel="noopener noreferrer"
+                    >プライバシーポリシー</a
+                  >に合意する</span
+                >
+              </label>
+            </div>
+
+            <!-- 送信するボタン -->
+            <div class="contact__button">
+              <button type="submit" class="button">上記の内容を送信する</button>
+            </div>
+          </form>
+        </div>
+      </section>
+      <!-- Contactセクションここまで -->
+
+      <!--  Footerここから -->
+      <footer class="footer">
+        <div class="footer__decoration visible-lg">
+          <img
+            src="./img/deco-pawpads-upper-right.svg"
+            alt="猫の肉球"
+            class="footer__decoration-image"
+            width="100"
+            height="220"
+          />
+        </div>
+        <div class="footer__inner inner">
+          <!-- SNSフォロー誘導 -->
+          <section class="footer__sns-links sns-links">
+            <h2 class="sns-links__title">\ Please Follow Us! /</h2>
+            <ul class="sns-links__list">
+              <li class="sns-links__item">
+                <a
+                  href="#"
+                  class="sns-links__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="./img/footer-icon-youtube.svg"
+                    alt="Youtubeへのリンク"
+                    width="34"
+                    height="24"
+                  />
+                </a>
+              </li>
+              <li class="sns-links__item">
+                <a
+                  href="#"
+                  class="sns-links__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="./img/footer-icon-instagram.svg"
+                    alt="Instagramへのリンク"
+                    width="40"
+                    height="40"
+                  />
+                </a>
+              </li>
+              <li class="sns-links__item">
+                <a
+                  href="#"
+                  class="sns-links__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="./img/footer-icon-twitter.svg"
+                    alt="Twitterへのリンク"
+                    width="35"
+                    height="29"
+                  />
+                </a>
+              </li>
+            </ul>
+          </section>
+
+          <!-- レタードロゴ -->
+          <div class="footer__logo-letter">
+            <picture class="footer__logo-letter-image">
+              <source
+                media="(min-width: 768px)"
+                srcset="./img/text-title-onomichi.svg"
+                width="891"
+                height="97"
+              />
+              <img
+                src="./img/sp/text-title-onomichi.svg"
+                alt="ONOMICHI"
+                decoding="async"
+                width="357"
+                height="40"
+              />
+            </picture>
+          </div>
+
+          <!-- 連絡先 -->
+          <div class="footer__address-wrap">
+            <div class="address-wrap">
+              <!-- Googleマップ -->
+              <div class="address-wrap__map">
+                <iframe
+                  title="Google Map showing Onomichi location"
+                  src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3291.6340638573993!2d133.20174307573194!3d34.41064597302425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzTCsDI0JzM4LjMiTiAxMzPCsDEyJzE1LjUiRQ!5e0!3m2!1sja!2sjp!4v1762219996089!5m2!1sja!2sjp"
+                  width="512"
+                  height="400"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+
+              <!-- 会社info -->
+              <div class="address-wrap__company-info">
+                <div class="company-info">
+                  <h3 class="company-info__logo">
+                    <picture class="company-info__logo-image">
+                      <source
+                        media="(min-width: 768px)"
+                        srcset="./img/logo.svg"
+                        width="183"
+                        height="24"
+                      />
+                      <img
+                        src="./img/sp/logo.svg"
+                        alt="SnapOnomichi"
+                        decoding="async"
+                        width="210"
+                        height="27"
+                      />
+                    </picture>
+                  </h3>
+                  <dl class="company-info__list">
+                    <div class="company-info__list-wrap">
+                      <dt class="company-info__term">運営者</dt>
+                      <dd class="company-info__list-desc">
+                        観光キャンペーン運営事務局
+                      </dd>
+                    </div>
+                    <div class="company-info__list-wrap">
+                      <dt class="company-info__term">住所</dt>
+                      <dd class="company-info__list-desc">
+                        広島県尾道市久保１丁目○−○
+                      </dd>
+                    </div>
+                    <div class="company-info__list-wrap">
+                      <dt class="company-info__term">営業時間</dt>
+                      <dd class="company-info__list-desc">
+                        平日9:00-17:00（土・日・祝は休み）
+                      </dd>
+                    </div>
+                    <div class="company-info__list-wrap">
+                      <dt class="company-info__term">電話番号</dt>
+                      <dd class="company-info__list-desc">000-0000-0000</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ページトップボタン -->
+        <div class="footer__page-top">
+          <button id="js-pagetop-btn" class="page-top" type="button">
+            <img
+              src="./img/banner-pagetop.svg"
+              alt="トップへ戻るボタン"
+              width="104"
+              height="108"
+            />
+          </button>
+        </div>
+
+        <!-- フッター下部 -->
+        <div class="footer__bottom">
+          <small class="footer__copyright">
+            Copyright © Tourism campaign management office.
+          </small>
+        </div>
+      </footer>
+      <!--  Footerここまで -->
+    </div>
+
+    <!-- jsファイルの読み込み -->
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"
+    ></script>
+    <script
+      defer
+      src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    ></script>
+    <script defer src="./js/script.js"></script>
+  </body>
+</html>
