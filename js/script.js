@@ -47,21 +47,34 @@ const aboutSwiper = new Swiper(".about-swiper", {
   },
 });
 
-// Prizesセクションのモーダル
+// ==========================================
+// Prizesセクションのモーダル制御
+// ==========================================
+
+// モーダルを開く処理
 jQuery(".js-modal-open").on("click", function (e) {
   e.preventDefault();
 
   const $dlg = jQuery(jQuery(this).data("dialog")); // $("#prize-modal-1")
-  if (!$dlg.length) return;
+  if (!$dlg.length) return; // 対象のモーダルが存在しない場合は処理を中断
   $dlg[0].showModal(); // ← jQueryオブジェクトではなく“生DOM”に対して呼ぶ
 });
 
+// モーダルを閉じる処理（「閉じる」ボタン）
 jQuery(".js-modal-close").on("click", function (e) {
   e.preventDefault();
 
   const $dlg = jQuery(jQuery(this).data("dialog")); // $("#prize-modal-1")
   if (!$dlg.length) return;
   $dlg[0].close(); // ← jQueryオブジェクトではなく“生DOM”に対して呼ぶ
+});
+
+// モーダルを閉じる処理（モーダルの背景（backdrop）をクリックした時）
+jQuery(".prizes-modal").on("click", function (e) {
+  // クリックされた要素がダイアログ自身（＝背景部分）であるか判定
+  if (e.target === this) {
+    this.close();
+  }
 });
 
 // SpotsセクションのSwiper
