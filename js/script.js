@@ -5,7 +5,19 @@ jQuery("#js-drawer-icon").on("click", function () {
   // メニューがスライドして開閉する
   jQuery("#js-drawer").slideToggle();
   //スクロールできないようにする
-  $("body").toggleClass("is-fixed");
+  jQuery("body").toggleClass("is-fixed");
+});
+
+// リサイズ時の処理（900px以上になったらメニューを閉じる）
+jQuery(window).on("resize", function () {
+  if (window.innerWidth >= 900) {
+    // 1. アイコンの✖状態を解除
+    jQuery("#js-drawer-icon").removeClass("is-checked");
+    // 2. メニューを閉じる
+    jQuery("#js-drawer").slideUp();
+    // 3. bodyの固定（スクロール不可）を解除
+    jQuery("body").removeClass("is-fixed");
+  }
 });
 
 // AboutセクションのSwiper
