@@ -687,6 +687,12 @@ body.is-fixed {
     bottom: 149px;
   }
 }
+@media (width >= 1720px) {
+  .about__decoration-stairs {
+    right: auto;
+    left: 0;
+  }
+}
 
 .about__decoration-cat-footprints {
   width: 54px;

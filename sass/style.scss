@@ -630,6 +630,11 @@ body {
     right: calc(50% + 432px);
     bottom: 149px;
   }
+
+  @media (width >= 1720px) {
+    right: auto;
+    left: 0;
+  }
 }
 
 .about__decoration-cat-footprints {
