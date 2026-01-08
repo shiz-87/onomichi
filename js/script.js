@@ -1,26 +1,34 @@
+// ==========================================
 // ドロワーメニューの開閉操作
+// ==========================================
+
+// 1. アイコンクリックでの開閉
 jQuery("#js-drawer-icon").on("click", function () {
-  // アイコンが✖になる
   jQuery(this).toggleClass("is-checked");
-  // メニューがスライドして開閉する
   jQuery("#js-drawer").slideToggle();
-  //スクロールできないようにする
   jQuery("body").toggleClass("is-fixed");
 });
 
-// リサイズ時の処理（900px以上になったらメニューを閉じる）
+// 2. ドロワー内のリンクをクリックしたら閉じる
+jQuery('#js-drawer a[href^="#"]').on("click", function (e) {
+  jQuery("#js-drawer-icon").removeClass("is-checked");
+  jQuery("#js-drawer").slideUp();
+  jQuery("body").removeClass("is-fixed");
+});
+
+// 3. リサイズ時の処理（900px以上になったら状態をリセット）
 jQuery(window).on("resize", function () {
   if (window.innerWidth >= 900) {
-    // 1. アイコンの✖状態を解除
     jQuery("#js-drawer-icon").removeClass("is-checked");
-    // 2. メニューを閉じる
     jQuery("#js-drawer").slideUp();
-    // 3. bodyの固定（スクロール不可）を解除
     jQuery("body").removeClass("is-fixed");
   }
 });
 
+// ==========================================
 // AboutセクションのSwiper
+// ==========================================
+
 const aboutSwiper = new Swiper(".about-swiper", {
   loop: true,
   width: 100,
@@ -77,7 +85,10 @@ jQuery(".prizes-modal").on("click", function (e) {
   }
 });
 
+// ==========================================
 // SpotsセクションのSwiper
+// ==========================================
+
 const spotsSwiper = new Swiper(".spots__swiper", {
   loop: true,
   spaceBetween: 16,
@@ -108,7 +119,10 @@ const spotsSwiper = new Swiper(".spots__swiper", {
   },
 });
 
+// ==========================================
 // Q&Aセクションのアコーディオン
+// ==========================================
+
 jQuery(".js-accordion").on("click", function (e) {
   e.preventDefault();
 
@@ -116,7 +130,10 @@ jQuery(".js-accordion").on("click", function (e) {
   jQuery(this).next().slideToggle();
 });
 
-// トップへ戻るボタンの表示・非表示
+// ==========================================
+// トップへ戻るボタンの表示・非表示・動作
+// ==========================================
+
 jQuery(window).on("scroll", function () {
   if (jQuery(this).scrollTop() > 300) {
     jQuery("#js-pagetop-btn").fadeIn(300);
@@ -130,14 +147,11 @@ jQuery("#js-pagetop-btn").on("click", function () {
   $("html, body").animate({ scrollTop: 0 }, 500);
 });
 
+// ==========================================
 // 送信完了アラート
+// ==========================================
+
 const form = document.querySelector(".contact__form");
 form.addEventListener("submit", (e) => {
   if (form.checkValidity()) alert("送信完了");
-});
-
-// ドロワーメニューを閉じる
-jQuery('#js-drawer a[href^="#"]').on("click", function (e) {
-  jQuery("#js-drawer-icon").removeClass("is-checked");
-  jQuery("#js-drawer").slideUp();
 });
